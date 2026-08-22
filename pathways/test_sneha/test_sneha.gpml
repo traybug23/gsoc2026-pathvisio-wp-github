@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="test sneha" Organism="Homo sapiens">
+  <Comment Source="WikiPathways-description" />
+  <Graphics BoardWidth="587.0" BoardHeight="347.5" />
+  <DataNode TextLabel="Metabolite 1" GraphId="b3ca3" Type="Metabolite">
+    <Graphics CenterX="332.0" CenterY="255.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="3955e7" />
+    <Xref Database="" ID="" />
+  </DataNode>
+  <DataNode TextLabel="Metabolite 2" GraphId="ab35f" Type="Metabolite">
+    <Graphics CenterX="512.0" CenterY="255.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="3955e7" />
+    <Xref Database="" ID="" />
+  </DataNode>
+  <DataNode TextLabel="Catalyst 1" GraphId="c5cae" Type="Protein">
+    <Graphics CenterX="422.0" CenterY="205.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
+    <Xref Database="" ID="" />
+  </DataNode>
+  <DataNode TextLabel="Catalyst 2" GraphId="e35de" Type="Protein">
+    <Graphics CenterX="422.0" CenterY="305.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
+    <Xref Database="" ID="" />
+  </DataNode>
+  <Interaction GraphId="b81d4">
+    <Graphics ZOrder="12288" LineThickness="1.0">
+      <Point GraphId="a7fa2" X="377.0" Y="255.0" GraphRef="b3ca3" RelX="1.0" RelY="0.0" />
+      <Point GraphId="ea8a5" X="467.0" Y="255.0" GraphRef="ab35f" RelX="-1.0" RelY="0.0" ArrowHead="mim-conversion" />
+      <Anchor Position="0.5" Shape="None" GraphId="f3de4" />
+    </Graphics>
+    <Xref Database="" ID="" />
+  </Interaction>
+  <Interaction GraphId="ba41b">
+    <Graphics ZOrder="12288" LineThickness="1.0">
+      <Point GraphId="ef2d0" X="422.0" Y="217.5" GraphRef="c5cae" RelX="0.0" RelY="1.0" />
+      <Point GraphId="f0565" X="422.0" Y="255.0" GraphRef="f3de4" RelX="0.0" RelY="0.0" ArrowHead="mim-catalysis" />
+    </Graphics>
+    <Xref Database="" ID="" />
+  </Interaction>
+  <Interaction GraphId="f2be7">
+    <Graphics ZOrder="12288" LineThickness="1.0">
+      <Point GraphId="aa0ba" X="467.0" Y="261.25" GraphRef="ab35f" RelX="-1.0" RelY="0.5" />
+      <Point GraphId="c5c35" X="377.0" Y="261.25" GraphRef="b3ca3" RelX="1.0" RelY="0.5" ArrowHead="mim-conversion" />
+      <Anchor Position="0.5" Shape="None" GraphId="fd83b" />
+    </Graphics>
+    <Xref Database="" ID="" />
+  </Interaction>
+  <Interaction GraphId="b9148">
+    <Graphics ZOrder="12288" LineThickness="1.0">
+      <Point GraphId="d00f1" X="422.0" Y="292.5" GraphRef="e35de" RelX="0.0" RelY="-1.0" />
+      <Point GraphId="de024" X="422.0" Y="261.25" GraphRef="fd83b" RelX="0.0" RelY="0.0" ArrowHead="mim-catalysis" />
+    </Graphics>
+    <Xref Database="" ID="" />
+  </Interaction>
+  <InfoBox CenterX="0.0" CenterY="0.0" />
+</Pathway>
